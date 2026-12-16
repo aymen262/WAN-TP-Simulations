@@ -6,7 +6,7 @@ export async function loadSimData(tpId: string): Promise<SimData> {
   const cached = simCache.get(tpId);
   if (cached) return cached;
 
-  const response = await fetch(`/sims/${encodeURIComponent(tpId)}.js`);
+  const response = await fetch(`sims/${encodeURIComponent(tpId)}.js`);
   if (!response.ok) {
     throw new Error(`Impossible de charger la simulation (${response.status})`);
   }
