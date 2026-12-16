@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Technologies WAN – Simulations des TP",
+  "description": "Dix travaux pratiques WAN (MPLS, VPN MPLS, BGP, redistribution, NAT, IPsec, GRE, Frame Relay) à rejouer dans le navigateur, avec captures Wireshark et comptes rendus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
